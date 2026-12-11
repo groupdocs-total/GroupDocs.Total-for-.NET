@@ -7,6 +7,9 @@ Runnable code for [GroupDocs.Total for .NET](https://products.groupdocs.com/tota
 containing every GroupDocs document API: viewing, conversion, comparison, signing, annotation,
 editing, metadata, search, watermarking, merging, parsing, redaction and assembly.
 
+> **Use it from AI agents.** [GroupDocs.Total MCP Server](https://products.groupdocs.com/total/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-total/total-net-mcp:latest`.
+
 The repository holds two things, for two different moments:
 
 | | What it is | Start here when you want to |

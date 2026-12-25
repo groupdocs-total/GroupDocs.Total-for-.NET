@@ -201,11 +201,6 @@ deploy_key
 .claude/
 
 # >>> docs-to-code-examples (gitignore) - managed, do not edit inside >>>
-Examples/**/*.md
-Examples/**/*.txt
-Examples/**/output/
-Examples/**/content/
-Examples/**/images/
 Examples/**/annotation-add-area.*
 Examples/**/annotation-add-area/
 Examples/**/annotation-extract.*

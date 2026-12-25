@@ -56,6 +56,12 @@ namespace GroupDocs.Total.MVC.Products.Viewer.Cache
                 return;
             }
 
+            // Results that cannot be serialized, such as MailMessageViewInfo, are not cached
+            if (!(value is Stream) && !value.GetType().IsSerializable)
+            {
+                return;
+            }
+
             string filePath = this.GetCacheFilePath(key);
 
             Stream src = value as Stream;

@@ -16,11 +16,11 @@ namespace GroupDocs.Total.MVC.Products.Metadata.Config
 
         private readonly string tempDirectory = "Files/Metadata/Temp";
 
-        private readonly int fileOperationTimeout;
+        private readonly int fileOperationTimeout = 1000;
 
-        private readonly int fileOperationRetryCount;
+        private readonly int fileOperationRetryCount = 5;
 
-        private readonly int previewTimeLimit;
+        private readonly int previewTimeLimit = 5000;
 
         [JsonProperty]
         private string defaultDocument = "";

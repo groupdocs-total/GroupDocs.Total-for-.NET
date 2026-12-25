@@ -7,7 +7,7 @@
     <RootNamespace>GroupDocs.Total.Examples.CSharp.Framework</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="GroupDocs.Total.NETFramework" Version="26.6.0" />
+    <PackageReference Include="GroupDocs.Total.NETFramework" Version="26.12.0" />
     <!-- Required for tuple deconstruction on net462 (not in the BCL). Must be >= what GroupDocs.Total.NETFramework itself requires, or NuGet reports a downgrade (NU1605). -->
     <PackageReference Include="System.ValueTuple" Version="4.6.1" />
   </ItemGroup>

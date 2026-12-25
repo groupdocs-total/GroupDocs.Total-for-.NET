@@ -59,8 +59,8 @@ By default, license files are loaded from the `Licenses/` folder.
 ## Other Demo Apps
 
 - [GroupDocs.Total for .NET MVC](https://github.com/groupdocs-total/GroupDocs.Total-for-.NET/tree/main/Demos/MVC)
-- [GroupDocs.Total for Java Spring](https://github.com/groupdocs-total/GroupDocs.Total-for-Java/tree/main/Demos/Spring)
-- [GroupDocs.Total for Java Dropwizard](https://github.com/groupdocs-total/GroupDocs.Total-for-Java/tree/main/Demos/Dropwizard)
+- [GroupDocs.Total for Java Spring](https://github.com/groupdocs-total/GroupDocs.Total-for-Java-Spring)
+- [GroupDocs.Total for Java Dropwizard](https://github.com/groupdocs-total/GroupDocs.Total-for-Java-Dropwizard)
 
 ## Resources
 

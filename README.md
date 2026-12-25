@@ -5,7 +5,7 @@
 
 Runnable code for [GroupDocs.Total for .NET](https://products.groupdocs.com/total/net/) — one package
 containing every GroupDocs document API: viewing, conversion, comparison, signing, annotation,
-editing, metadata, search, watermarking, merging, parsing, redaction and assembly.
+editing, metadata, search, watermarking, merging, parsing, redaction, assembly and Markdown export.
 
 > **Use it from AI agents.** [GroupDocs.Total MCP Server](https://products.groupdocs.com/total/mcp/)
 > exposes this library to Claude, Cursor and GitHub Copilot as local tools: `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-total/total-net-mcp:latest`.
@@ -14,7 +14,7 @@ The repository holds two things, for two different moments:
 
 | | What it is | Start here when you want to |
 |---|---|---|
-| **[`Examples/`](Examples)** | 44 small console examples, one per feature, across all 13 products | Copy a working snippet for one specific task |
+| **[`Examples/`](Examples)** | 44 small console examples, one per feature, across 13 products | Copy a working snippet for one specific task |
 | **[`Demos/`](Demos)** | Two complete ASP.NET web applications | See the APIs wired into a real app end to end |
 
 ## Examples

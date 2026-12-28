@@ -14,7 +14,7 @@ public static class EditorHtmlToDocument
             using (EditableDocument original = editor.Edit(new WordProcessingEditOptions()))
             {
                 // Stand in for the user's edit in a web editor
-                string editedHtml = original.GetBodyContent()
+                string editedHtml = original.GetEmbeddedHtml()
                     .Replace("Consulting Services Agreement", "Consulting Services Agreement (revised)");
 
                 using (EditableDocument edited = EditableDocument.FromMarkup(editedHtml, null))

@@ -1,0 +1,44 @@
+# GroupDocs.Total for .NET - Code Examples
+
+> Runnable C# examples for GroupDocs.Total for .NET, which puts the 14 GroupDocs document APIs into one package: viewing, conversion, comparison, signing, annotation, editing, metadata, search, watermarking, merging, parsing, redaction, assembly and Markdown export.
+
+Repository: https://github.com/groupdocs-total/GroupDocs.Total-for-.NET
+.NET 6 and later: dotnet add package GroupDocs.Total
+.NET Framework 4.6.2 and later: dotnet add package GroupDocs.Total.NETFramework
+
+From the repository root, with the .NET 8 SDK:
+
+- dotnet run --project Examples/GroupDocs.Total.Examples.CSharp.Net/GroupDocs.Total.Examples.CSharp.Net.csproj
+- The same command with "-- --list" lists the examples, with "-- --example ViewerRenderToHtml" it runs one of them.
+
+Examples/ is generated from the documentation. Edit the docs, not the generated classes.
+Do not invent a format count.
+
+## Examples by product
+
+The code is in Examples/GroupDocs.Total.Examples.CSharp/DeveloperGuide/. These pages explain it and show the output:
+
+- [Annotation](https://docs.groupdocs.com/total/net/developer-guide/annotation.md): mark an area, highlight text, read annotations
+- [Assembly](https://docs.groupdocs.com/total/net/developer-guide/assembly.md): fill a template from .NET objects, as Word or PDF
+- [Comparison](https://docs.groupdocs.com/total/net/developer-guide/comparison.md): compare two documents, list changes, accept or reject them
+- [Conversion](https://docs.groupdocs.com/total/net/developer-guide/conversion.md): PDF to Word, Word to PDF, selected pages, document info
+- [Editor](https://docs.groupdocs.com/total/net/developer-guide/editor.md): Word to HTML and back, save as RTF
+- [Merger](https://docs.groupdocs.com/total/net/developer-guide/merger.md): join documents, extract pages, document info
+- [Metadata](https://docs.groupdocs.com/total/net/developer-guide/metadata.md): read, find and remove metadata
+- [Parser](https://docs.groupdocs.com/total/net/developer-guide/parser.md): extract text and Markdown, document info
+- [Redaction](https://docs.groupdocs.com/total/net/developer-guide/redaction.md): remove a phrase, a text pattern or metadata
+- [Search](https://docs.groupdocs.com/total/net/developer-guide/search.md): build an index, fuzzy and boolean queries
+- [Signature](https://docs.groupdocs.com/total/net/developer-guide/signature.md): sign with text or a QR code, find signatures
+- [Viewer](https://docs.groupdocs.com/total/net/developer-guide/viewer.md): render to HTML, PDF and PNG, document info
+- [Watermark](https://docs.groupdocs.com/total/net/developer-guide/watermark.md): text and image watermarks, watermarks in spreadsheets
+
+## Docs
+
+- [Documentation](https://docs.groupdocs.com/total/net/)
+- [Installation](https://docs.groupdocs.com/total/net/installation/)
+- [Licensing and evaluation](https://docs.groupdocs.com/total/net/licensing-and-evaluation/)
+- [Running in Docker](https://docs.groupdocs.com/total/net/running-in-docker/)
+- [Supported file formats](https://docs.groupdocs.com/total/net/supported-document-formats/)
+- [Release notes](https://releases.groupdocs.com/total/net/release-notes/)
+- [Full documentation as one text file](https://docs.groupdocs.com/total/net/llms-full.txt)
+- [MCP server](https://docs.groupdocs.com/total/net/mcp/)

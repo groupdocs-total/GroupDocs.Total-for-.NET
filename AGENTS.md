@@ -42,11 +42,12 @@ A run of all examples ends with exit code 0 even when some of them fail, so look
 
 - Without a license, `MetadataSanitize`, `SignatureSignWithText`, `SignatureSignWithQrCode`, `SignatureSearch` and `AnnotationHighlight` stop at the limits of evaluation mode.
 - `LicenseFromFile`, `LicenseFromStream` and `LicenseEmbedded` look for `GroupDocs.Total.lic` next to the executable. `LicenseMetered` needs metered keys.
-- On Linux, the three `Watermark*` examples need the system packages listed in https://docs.groupdocs.com/total/net/running-in-docker/
+- On Linux, `ConvertAndWatermark` and the three `Watermark*` examples need the system packages listed in https://docs.groupdocs.com/total/net/running-in-docker/
 
 ## Writing code with GroupDocs.Total
 
 - Each product keeps its own namespace: `GroupDocs.Conversion`, `GroupDocs.Viewer` and so on. Option classes are often one level deeper, such as `GroupDocs.Conversion.Options.Convert`.
+- Products share type names (`Font`, `LoadOptions`, `FileType`, ...). A C# file that imports two products may need a `using` alias or the full type name (error CS0104): https://docs.groupdocs.com/total/net/developer-guide/combine-products/
 - One call licenses all products: `GroupDocs.Total.License.SetLicense("GroupDocs.Total.lic")`. Make it before you use any other class.
 - Do not add single-product packages such as `GroupDocs.Viewer` next to GroupDocs.Total. The same types would exist in two assemblies (error CS0433).
 - `Merger.Save("merged.pdf")` writes to a folder `Output` next to the application. Include a folder in the path: `./merged.pdf`.

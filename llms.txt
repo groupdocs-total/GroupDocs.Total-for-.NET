@@ -31,6 +31,7 @@ The code is in Examples/GroupDocs.Total.Examples.CSharp/DeveloperGuide/. These p
 - [Signature](https://docs.groupdocs.com/total/net/developer-guide/signature.md): sign with text or a QR code, find signatures
 - [Viewer](https://docs.groupdocs.com/total/net/developer-guide/viewer.md): render to HTML, PDF and PNG, document info
 - [Watermark](https://docs.groupdocs.com/total/net/developer-guide/watermark.md): text and image watermarks, watermarks in spreadsheets
+- [Several products in one C# file](https://docs.groupdocs.com/total/net/developer-guide/combine-products.md): convert to PDF and add a watermark, compiler error CS0104
 
 ## Docs
 

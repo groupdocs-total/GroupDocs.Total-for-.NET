@@ -14,7 +14,7 @@ The repository holds two things, for two different moments:
 
 | | What it is | Start here when you want to |
 |---|---|---|
-| **[`Examples/`](Examples)** | 44 small console examples, one per feature, across 13 products | Copy a working snippet for one specific task |
+| **[`Examples/`](Examples)** | 45 small console examples, one per feature, across 13 products | Copy a working snippet for one specific task |
 | **[`Demos/`](Demos)** | Two complete ASP.NET web applications | See the APIs wired into a real app end to end |
 
 ## Examples

@@ -4,6 +4,7 @@ using System.Threading.Tasks;
 using GroupDocs.Total;
 using GroupDocs.Total.Examples.CSharp.DeveloperGuide.Annotation;
 using GroupDocs.Total.Examples.CSharp.DeveloperGuide.Assembly;
+using GroupDocs.Total.Examples.CSharp.DeveloperGuide.CombineProducts;
 using GroupDocs.Total.Examples.CSharp.DeveloperGuide.Comparison;
 using GroupDocs.Total.Examples.CSharp.DeveloperGuide.Conversion;
 using GroupDocs.Total.Examples.CSharp.DeveloperGuide.Editor;
@@ -66,6 +67,7 @@ var examples = new (string Name, Action Run)[]
     ("AnnotationAddArea", AnnotationAddArea.Run),
     ("AnnotationHighlight", AnnotationHighlight.Run),
     ("AnnotationExtract", AnnotationExtract.Run),
+    ("ConvertAndWatermark", ConvertAndWatermark.Run),
     ("LicenseFromFile", LicenseFromFile.Run),
     ("LicenseFromStream", LicenseFromStream.Run),
     ("LicenseEmbedded", LicenseEmbedded.Run),
